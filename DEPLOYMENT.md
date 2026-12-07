@@ -52,6 +52,65 @@ single persistent Node host, or migrate the website to a managed database and
 validate concurrency, backups, and restores. Until then, run the website on a
 single persistent host and keep `.data/` and `.env.local` out of source control.
 
+### Deploy the website to a VPS with Docker
+
+The website includes a Docker Compose setup with a persistent SQLite volume and
+Caddy for automatic HTTPS. This is for one VPS and one web container; do not
+scale it to multiple replicas. The native mobile app is not included in this
+website deployment.
+
+1. Point a DNS `A` record for a registered domain to the VPS public IPv4
+   address. If using `AAAA`, ensure the VPS also accepts IPv6 traffic. Allow
+   inbound ports 80 and 443 in the provider firewall.
+
+   For temporary testing without a purchased domain, you can use the
+   third-party `nip.io` wildcard hostname. Get the VPS public IPv4 from the
+   provider dashboard (or run `curl -4 https://api.ipify.org` on the VPS), then
+   use `<VPS_IPV4>.nip.io` as the hostname. This is not a domain you own and
+   should not be treated as a permanent business address.
+2. Install Docker Engine and the Docker Compose plugin on an Ubuntu/Debian VPS.
+   Clone the repository on that VPS, then enter `web/`:
+
+   ```sh
+   git clone https://github.com/vanitha-spec/sri_samardh.git
+   cd sri_samardh/web
+   ```
+3. Create the production environment file and edit it locally on the VPS:
+
+   ```sh
+   cp .env.production.example .env.production
+   nano .env.production
+   ```
+
+   Set `SITE_DOMAIN` to a hostname that resolves to the VPS and
+   `NEXT_PUBLIC_SITE_URL` to its `https://` URL. For temporary `nip.io` use,
+   replace `<VPS_IPV4>` in both values with the actual address, for example
+   `SITE_DOMAIN=203.0.113.10.nip.io` and
+   `NEXT_PUBLIC_SITE_URL=https://203.0.113.10.nip.io` (the address shown is an
+   example only). Set a unique `ADMIN_PASSWORD` (at least 12 characters) and
+   generate `ADMIN_SESSION_SECRET` with `openssl rand -base64 48`. Keep this
+   file private; do not commit it or paste secrets into chat. `GROQ_API_KEY` is
+   optional.
+4. From `web/`, validate configuration and start the site:
+
+   ```sh
+   docker compose --env-file .env.production config --quiet
+   docker compose --env-file .env.production up --build -d
+   docker compose --env-file .env.production ps
+   docker compose --env-file .env.production logs --tail=100 web caddy
+   ```
+
+   Caddy obtains and renews the HTTPS certificate when the public DNS record
+   points to this VPS. The site then appears at `https://<SITE_DOMAIN>`.
+5. Keep the named `shop-data` volume intact during updates. Back up the SQLite
+   volume and test restoring it; do not delete volumes with `docker compose
+   down -v`. Configure off-site backups and monitor disk space before accepting
+   real orders.
+
+The Compose file requires a hostname that resolves to the VPS and an HTTPS URL
+at build time. Do not use an unregistered name. This workspace cannot access
+or publish to the user's VPS, so run these commands from the VPS itself.
+
 For local or persistent-host verification, open `/`, `/cart`, `/checkout`,
 `/admin`, `/robots.txt`, `/sitemap.xml`, and `/manifest.webmanifest`.
 
