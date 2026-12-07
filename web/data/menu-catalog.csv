@@ -1,0 +1,165 @@
+category,product_name,brand,variant,pack_size,price_inr,unit
+Biscuits,Parle G,Parle,Glucose,Small Packet,10,packet
+Biscuits,50-50,Britannia,Sweet and Salt,Small Packet,10,packet
+Biscuits,Happy Happy,Sunfeast,Chocolate,Small Packet,10,packet
+Biscuits,Dark Fantasy,Sunfeast,Chocolate,Small Packet,10,packet
+Biscuits,Marie Gold,Britannia,Classic,Small Packet,10,packet
+Biscuits,Good Day,Britannia,Butter,Small Packet,10,packet
+Biscuits,Good Day,Britannia,Cashew,Small Packet,10,packet
+Biscuits,Good Day,Britannia,Choco Chip,Small Packet,10,packet
+Biscuits,Milk Bikis,Britannia,Milk Cream,Small Packet,10,packet
+Biscuits,Bourbon,Britannia,Chocolate Cream,Small Packet,10,packet
+Biscuits,Jim Jam,Britannia,Jam Cream,Small Packet,10,packet
+Biscuits,Oreo,Mondelez,Chocolate Cream,Small Packet,10,packet
+Biscuits,Hide and Seek,Parle,Chocolate Chip,Small Packet,10,packet
+Biscuits,Krackjack,Parle,Sweet and Salt,Small Packet,10,packet
+Biscuits,Monaco,Parle,Classic Salted,Small Packet,10,packet
+Biscuits,Marie Light,Britannia,Light,Small Packet,10,packet
+Biscuits,Tiger,Parle,Glucose,Small Packet,10,packet
+Biscuits,Treat,Parle,Chocolate Cream,Small Packet,10,packet
+Biscuits,Sunfeast Cream,Sunfeast,Orange Cream,Small Packet,10,packet
+Biscuits,Sunfeast Cream,Sunfeast,Chocolate Cream,Small Packet,10,packet
+Biscuits,Sunfeast Cream,Sunfeast,Strawberry Cream,Small Packet,10,packet
+Biscuits,Little Hearts,Britannia,Sweet Hearts,Small Packet,10,packet
+Biscuits,Nice Time,Britannia,Sugar Sprinkled,Small Packet,10,packet
+Biscuits,Unibic,Unibic,Chocolate Chip,Small Packet,10,packet
+Biscuits,Unibic,Unibic,Butter Cookies,Small Packet,10,packet
+Biscuits,Osmania,Local Bakery,Osmania,Small Packet,10,packet
+Biscuits,Khari,Local Bakery,Plain,Small Packet,10,packet
+Biscuits,Coconut Biscuits,Local Bakery,Coconut,Small Packet,10,packet
+Chocolates,KitKat,Nestle,Classic,Small Packet,10,packet
+Chocolates,Perk,Cadbury,Wafer Chocolate,Small Packet,10,packet
+Chocolates,Munch,Nestle,Wafer Chocolate,Small Packet,10,packet
+Chocolates,5 Star,Cadbury,Caramel Chocolate,Small Packet,10,packet
+Chocolates,Dairy Milk,Cadbury,Milk Chocolate,Small Packet,10,packet
+Chocolates,Milkybar,Nestle,White Chocolate,Small Packet,10,packet
+Chocolates,Temptations,Cadbury,Chocolate,Small Packet,10,packet
+Chocolates,Choco Pie,Lotte,Chocolate Marshmallow,Mini Pack,10,packet
+Chocolates,Choco Stick,Local Brand,Chocolate Wafer,Small Packet,10,packet
+Chocolates,Fantastik,Cadbury,Chocolate Wafer,Small Packet,10,packet
+Chocolates,Choki Choki,LOTTE,Chocolate Paste,Small Pack,10,packet
+Chocolates,Melody,Parle,Chocolate Toffee,Small Pack,10,packet
+Chocolates,Eclairs,Cadbury,Chocolate Toffee,Small Pack,10,packet
+Chocolates,Kismi,Parle,Caramel Toffee,Small Pack,10,packet
+Chocolates,Alpenliebe,Perfetti,Caramel Candy,Small Pack,10,packet
+Loose Chocolates,KitKat Mini,Nestle,Chocolate,Single Piece,5,piece
+Loose Chocolates,Perk Mini,Cadbury,Wafer,Single Piece,5,piece
+Loose Chocolates,Munch Mini,Nestle,Wafer,Single Piece,5,piece
+Loose Chocolates,5 Star Mini,Cadbury,Caramel,Single Piece,5,piece
+Loose Chocolates,Dairy Milk Mini,Cadbury,Milk Chocolate,Single Piece,5,piece
+Loose Chocolates,Melody,Parle,Chocolate Toffee,Single Piece,5,piece
+Loose Chocolates,Eclairs,Cadbury,Chocolate Toffee,Single Piece,5,piece
+Loose Chocolates,Kismi,Parle,Caramel,Single Piece,5,piece
+Loose Chocolates,Alpenliebe,Perfetti,Caramel,Single Piece,5,piece
+Loose Chocolates,Center Fresh,Perfetti,Mint Gum,Single Piece,5,piece
+Loose Chocolates,Center Fruit,Perfetti,Fruit Gum,Single Piece,5,piece
+Loose Chocolates,Choco Eclairs,Generic,Chocolate Candy,Single Piece,5,piece
+Loose Chocolates,Chocolate Balls,Generic,Milk Chocolate,Single Piece,5,piece
+Loose Chocolates,Toffee,Generic,Assorted Flavours,Single Piece,5,piece
+Loose Chocolates,Caramel Candy,Generic,Caramel,Single Piece,5,piece
+Loose Chocolates,Strawberry Candy,Generic,Strawberry,Single Piece,5,piece
+Cool Drinks,Coca Cola,Coca Cola,Original,Small Bottle,10,bottle
+Cool Drinks,Sprite,Coca Cola,Lemon Lime,Small Bottle,10,bottle
+Cool Drinks,Thums Up,Coca Cola,Strong Cola,Small Bottle,10,bottle
+Cool Drinks,Fanta,Coca Cola,Orange,Small Bottle,10,bottle
+Cool Drinks,Limca,Coca Cola,Lemon,Small Bottle,10,bottle
+Cool Drinks,Maaza,Coca Cola,Mango,Small Bottle,10,bottle
+Cool Drinks,Minute Maid,Coca Cola,Fruit Drink,Small Pack,10,pack
+Cool Drinks,Pepsi,Pepsi,Original,Small Bottle,10,bottle
+Cool Drinks,7UP,Pepsi,Lemon Lime,Small Bottle,10,bottle
+Cool Drinks,Mirinda,Pepsi,Orange,Small Bottle,10,bottle
+Cool Drinks,Mountain Dew,Pepsi,Citrus,Small Bottle,10,bottle
+Cool Drinks,Slice,Pepsi,Mango,Small Pack,10,pack
+Cool Drinks,Sting,Pepsi,Energy Drink,Small Bottle,20,bottle
+Cool Drinks,Campa Cola,Reliance,Cola,Small Bottle,10,bottle
+Cool Drinks,Campa Orange,Reliance,Orange,Small Bottle,10,bottle
+Cool Drinks,Campa Lemon,Reliance,Lemon,Small Bottle,10,bottle
+Cool Drinks,Campa Cola,Reliance,Cola,Small Bottle,20,bottle
+Cool Drinks,Campa Orange,Reliance,Orange,Small Bottle,20,bottle
+Cool Drinks,Campa Lemon,Reliance,Lemon,Small Bottle,20,bottle
+Cool Drinks,Frooti,Parle,Mango,Small Pack,10,pack
+Cool Drinks,Appy,Parle,Apple,Small Pack,10,pack
+Cool Drinks,Appy Fizz,Parle,Apple Sparkling,Small Bottle,20,bottle
+Cool Drinks,Paper Boat,Paper Boat,Mango,Small Pack,20,pack
+Cool Drinks,Coca Cola,Coca Cola,Original,250ml,20,bottle
+Cool Drinks,Sprite,Coca Cola,Lemon Lime,250ml,20,bottle
+Cool Drinks,Thums Up,Coca Cola,Strong Cola,250ml,20,bottle
+Cool Drinks,Fanta,Coca Cola,Orange,250ml,20,bottle
+Cool Drinks,Limca,Coca Cola,Lemon,250ml,20,bottle
+Cool Drinks,Maaza,Coca Cola,Mango,250ml,20,bottle
+Cool Drinks,Pepsi,Pepsi,Original,250ml,20,bottle
+Cool Drinks,7UP,Pepsi,Lemon Lime,250ml,20,bottle
+Cool Drinks,Mirinda,Pepsi,Orange,250ml,20,bottle
+Cool Drinks,Mountain Dew,Pepsi,Citrus,250ml,20,bottle
+Cool Drinks,Campa Cola,Reliance,Cola,250ml,20,bottle
+Cool Drinks,Campa Orange,Reliance,Orange,250ml,20,bottle
+Cool Drinks,Campa Lemon,Reliance,Lemon,250ml,20,bottle
+Cool Drinks,Coca Cola,Coca Cola,Original,500ml,40,bottle
+Cool Drinks,Sprite,Coca Cola,Lemon Lime,500ml,40,bottle
+Cool Drinks,Thums Up,Coca Cola,Strong Cola,500ml,40,bottle
+Cool Drinks,Fanta,Coca Cola,Orange,500ml,40,bottle
+Cool Drinks,Maaza,Coca Cola,Mango,500ml,40,bottle
+Cool Drinks,Pepsi,Pepsi,Original,500ml,40,bottle
+Cool Drinks,7UP,Pepsi,Lemon Lime,500ml,40,bottle
+Cool Drinks,Mountain Dew,Pepsi,Citrus,500ml,40,bottle
+Cool Drinks,Campa Cola,Reliance,Cola,500ml,40,bottle
+Cool Drinks,Coca Cola,Coca Cola,Original,1 Litre,60,bottle
+Cool Drinks,Sprite,Coca Cola,Lemon Lime,1 Litre,60,bottle
+Cool Drinks,Thums Up,Coca Cola,Strong Cola,1 Litre,60,bottle
+Cool Drinks,Fanta,Coca Cola,Orange,1 Litre,60,bottle
+Cool Drinks,Maaza,Coca Cola,Mango,1 Litre,60,bottle
+Cool Drinks,Pepsi,Pepsi,Original,1 Litre,60,bottle
+Cool Drinks,7UP,Pepsi,Lemon Lime,1 Litre,60,bottle
+Cool Drinks,Mountain Dew,Pepsi,Citrus,1 Litre,60,bottle
+Cool Drinks,Campa Cola,Reliance,Cola,1 Litre,60,bottle
+Cool Drinks,Coca Cola,Coca Cola,Original,2 Litre,100,bottle
+Cool Drinks,Sprite,Coca Cola,Lemon Lime,2 Litre,100,bottle
+Cool Drinks,Thums Up,Coca Cola,Strong Cola,2 Litre,100,bottle
+Cool Drinks,Fanta,Coca Cola,Orange,2 Litre,100,bottle
+Cool Drinks,Pepsi,Pepsi,Original,2 Litre,100,bottle
+Cool Drinks,7UP,Pepsi,Lemon Lime,2 Litre,100,bottle
+Cool Drinks,Mountain Dew,Pepsi,Citrus,2 Litre,100,bottle
+Water,Bisleri,Bisleri,Packaged Drinking Water,250ml,10,bottle
+Water,Kinley,Coca Cola,Packaged Drinking Water,250ml,5,bottle
+Water,Aquafina,Pepsi,Packaged Drinking Water,250ml,5,bottle
+Water,Generic Water,Local Brand,Packaged Drinking Water,250ml,5,bottle
+Water,Bisleri,Bisleri,Packaged Drinking Water,500ml,10,bottle
+Water,Kinley,Coca Cola,Packaged Drinking Water,500ml,10,bottle
+Water,Aquafina,Pepsi,Packaged Drinking Water,500ml,10,bottle
+Water,Generic Water,Local Brand,Packaged Drinking Water,500ml,10,bottle
+Water,Bisleri,Bisleri,Packaged Drinking Water,1 Litre,20,bottle
+Water,Kinley,Coca Cola,Packaged Drinking Water,1 Litre,20,bottle
+Water,Aquafina,Pepsi,Packaged Drinking Water,1 Litre,20,bottle
+Water,Generic Water,Local Brand,Packaged Drinking Water,1 Litre,20,bottle
+Water,Bisleri,Bisleri,Packaged Drinking Water,2 Litre,30,bottle
+Water,Kinley,Coca Cola,Packaged Drinking Water,2 Litre,30,bottle
+Water,Aquafina,Pepsi,Packaged Drinking Water,2 Litre,30,bottle
+Water,Generic Water,Local Brand,Packaged Drinking Water,2 Litre,30,bottle
+Ice Cream,Vanilla Cup,Amul,Vanilla,Small Cup,20,cup
+Ice Cream,Chocolate Cup,Amul,Chocolate,Small Cup,20,cup
+Ice Cream,Strawberry Cup,Amul,Strawberry,Small Cup,20,cup
+Ice Cream,Butterscotch Cup,Amul,Butterscotch,Small Cup,20,cup
+Ice Cream,Mango Cup,Amul,Mango,Small Cup,20,cup
+Ice Cream,Pista Cup,Amul,Pista,Small Cup,20,cup
+Ice Cream,Black Currant Cup,Amul,Black Currant,Small Cup,20,cup
+Ice Cream,Kesar Pista Cup,Amul,Kesar Pista,Small Cup,20,cup
+Ice Cream,Choco Chips Cup,Amul,Choco Chips,Small Cup,20,cup
+Ice Cream,Chocolate Cone,Amul,Chocolate,Single Cone,20,piece
+Ice Cream,Vanilla Cone,Amul,Vanilla,Single Cone,20,piece
+Ice Cream,Strawberry Cone,Amul,Strawberry,Single Cone,20,piece
+Ice Cream,Chocolate Bar,Amul,Chocolate,Single Bar,20,piece
+Ice Cream,Vanilla Bar,Amul,Vanilla,Single Bar,20,piece
+Ice Cream,Mango Bar,Amul,Mango,Single Bar,20,piece
+Ice Cream,Orange Candy,Generic,Orange,Single Piece,20,piece
+Ice Cream,Mango Candy,Generic,Mango,Single Piece,20,piece
+Ice Cream,Milk Candy,Generic,Milk,Single Piece,20,piece
+Ice Cream,Mava Kulfi,Generic,Mava,Single Stick,20,piece
+Ice Cream,Kesar Kulfi,Generic,Kesar,Single Stick,20,piece
+Ice Cream,Pista Kulfi,Generic,Pista,Single Stick,20,piece
+Ice Cream,Malai Kulfi,Generic,Malai,Single Stick,20,piece
+Ice Cream,Chocolate Kulfi,Generic,Chocolate,Single Stick,20,piece
+Ice Cream,Rabdi Kulfi,Generic,Rabdi,Single Stick,20,piece
+Ice Cream,Matka Kulfi,Generic,Malai,Small Matka,20,cup
+Ice Cream,Cassata Slice,Generic,Assorted,Single Slice,20,piece
+Ice Cream,Choco Sandwich,Generic,Chocolate,Single Piece,20,piece
+Ice Cream,Strawberry Sandwich,Generic,Strawberry,Single Piece,20,piece

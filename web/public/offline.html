@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#4b2d1f" />
+    <title>Sri Samardh · Offline</title>
+    <style>
+      :root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; background: #fbf7ee; color: #2c2823; }
+      body { display: grid; min-height: 100vh; margin: 0; place-items: center; padding: 24px; box-sizing: border-box; }
+      main { width: min(440px, 100%); padding: 30px; border: 1px solid #e8dfd2; border-radius: 20px; background: #fffdf8; text-align: center; box-sizing: border-box; }
+      img { width: 96px; height: 96px; }
+      h1 { color: #4b2d1f; font-size: 26px; }
+      p { color: #777168; line-height: 1.6; }
+      button { min-height: 46px; padding: 0 18px; border: 0; border-radius: 12px; background: #496b42; color: white; font: inherit; font-weight: 700; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/icon-192.png" alt="" />
+      <h1>You’re offline</h1>
+      <p>Reconnect to browse today’s menu and place an order. We do not save checkout or account pages for offline use.</p>
+      <button type="button" onclick="window.location.reload()">Try again</button>
+    </main>
+  </body>
+</html>
